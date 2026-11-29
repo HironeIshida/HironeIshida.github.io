@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>行列の低ランク近似 | 研究 | Hirone Ishida</title>
   <script src="../../assets/js/theme.js"></script>
-  <link rel="stylesheet" href="../../assets/css/style.css?v=2026112602">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=2026112901">
   <script>
     window.MathJax = {
       tex: {
@@ -53,7 +53,15 @@
 
     <div class="article-layout">
       <section class="section-block">
-        <p class="section-label">Method</p>
+        <ul class="keyword-list topic-nav" aria-label="関連ページ">
+          <li><a href="matrix-low-rank.html" class="active" aria-current="page">行列の低ランク近似</a></li>
+          <li><a href="tensor-decomposition.html">テンソル分解</a></li>
+          <li><a href="tensor-network.html">テンソルネットワーク</a></li>
+          <li><a href="tensor-train.html">Tensor Train</a></li>
+          <li><a href="qtt.html">QTT</a></li>
+          <li><a href="matrix-cross-interpolation.html">Matrix Cross Interpolation</a></li>
+          <li><a href="tci.html">TCI</a></li>
+        </ul>
         <h1>行列の低ランク近似</h1>
         <p class="article-lead">
           テンソルネットワークの基本は，「大きな対象を小さなパーツの積で表す」です．
@@ -69,15 +77,6 @@
           また，低ランク近似とは，行列を，より小さいランクの行列で近似することです．低ランク近似により，行列を保存しておくためのメモリコストを削減できます．
           行列分解の具体的な方法は，QR分解，LU分解をはじめ多く知られています．ここでは，分解により低ランク近似することを念頭に置き，特異値分解を用いて説明します．
         </p>
-        <ul class="mini-nav" aria-label="関連ページ">
-          <li><a href="matrix-low-rank.html" class="active" aria-current="page">行列の低ランク近似</a></li>
-          <li><a href="tensor-decomposition.html">テンソル分解</a></li>
-          <li><a href="tensor-network.html">テンソルネットワーク</a></li>
-          <li><a href="tensor-train.html">Tensor Train</a></li>
-          <li><a href="qtt.html">QTT</a></li>
-          <li><a href="matrix-cross-interpolation.html">Matrix Cross Interpolation</a></li>
-          <li><a href="tci.html">TCI</a></li>
-        </ul>
       </section>
 
       <section class="section-block">
