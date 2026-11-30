@@ -3,9 +3,6 @@ https://hironeishida.github.io/ja/index.html
 https://hironeishida.github.io/ja/cv.html
 https://hironeishida.github.io/ja/research.html
 https://hironeishida.github.io/ja/outputs.html
-https://hironeishida.github.io/ja/hobby.html
-https://hironeishida.github.io/ja/karuta.html
-https://hironeishida.github.io/ja/whiskey.html
 https://hironeishida.github.io/ja/research/matrix-low-rank.html
 https://hironeishida.github.io/ja/research/tensor-decomposition.html
 https://hironeishida.github.io/ja/research/tensor-network.html
